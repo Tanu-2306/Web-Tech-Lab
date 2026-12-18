@@ -1,0 +1,164 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* Center the login form */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Gradient Border */
+.login-box {
+    width: 250px;
+    height: 585px;
+    padding: 5px;
+    background: linear-gradient(135deg, #a442ed, #e000e9, #20c6dc, #567be8);
+}
+
+/* White inner box */
+.login-box form {
+    background: white;
+    height: 100%;
+    padding: 40px 25px;
+    position: relative;
+}
+
+.login-box h2 {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 38px;
+    color: #222;
+}
+
+/* Input fields */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    font-size: 10px;
+    color: #555;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.input-field {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.input-field i {
+    color: #aaa;
+    font-size: 12px;
+    margin-right: 10px;
+}
+
+.input-field input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 10px;
+    color: #555;
+}
+
+.input-field input::placeholder {
+    color: #aaa;
+}
+
+/* Forgot password */
+.forgot {
+    text-align: right;
+    margin-top: -5px;
+}
+
+.forgot a {
+    text-decoration: none;
+    color: #777;
+    font-size: 9px;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    height: 34px;
+    margin-top: 28px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #20d4c9, #d500e9);
+    color: white;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+/* Social section */
+.social-section {
+    text-align: center;
+    margin-top: 38px;
+}
+
+.social-section p,
+.signup-section p {
+    font-size: 9px;
+    color: #777;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 18px;
+}
+
+.social-icons a {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.facebook {
+    background: #3b5998;
+}
+
+.twitter {
+    background: #1da1f2;
+}
+
+.google {
+    background: #db4437;
+}
+
+/* Sign Up section */
+.signup-section {
+    position: absolute;
+    bottom: 35px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.signup-section a {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 9px;
+    text-decoration: none;
+    color: #333;
+}
